@@ -24,11 +24,15 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     testImplementation(platform("org.junit:junit-bom:5.9.1"))
     testImplementation("org.junit.jupiter:junit-jupiter")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.10.0")
+    testImplementation("org.mockito:mockito-core:5.10.0")
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
     implementation("org.springframework.boot:spring-boot-starter-web")
     implementation("org.springframework.boot:spring-boot-starter-data-mongodb")
     implementation("org.springframework.boot:spring-boot-starter-security")
     implementation("org.springframework.boot:spring-boot-starter-websocket:3.2.2")
-    implementation("com.amazonaws:aws-java-sdk-s3:1.12.664")
+    implementation("software.amazon.awssdk:s3:2.21.42")
+    implementation("software.amazon.awssdk:auth:2.21.42")
 
 
     // jjwt
